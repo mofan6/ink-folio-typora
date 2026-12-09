@@ -1,11 +1,13 @@
 /*
- * MOFAN Folio / 墨笺 · Snowleaf / 雪笺
- * Typora 1.x theme adaptation by MOFAN.
- * Based on Esther Design System by ESTHER不二 (esthersjw), © 2026.
- * Source: https://github.com/esthersjw/esther-design-system
- * Changes: Typora styling, compact document headings and print pagination. Pure white screen and print backgrounds.
- * License: CC BY-NC-SA 4.0
- * https://creativecommons.org/licenses/by-nc-sa/4.0/
+ * Ink Folio / 墨笺 · Amberleaf / 暖笺
+ * Typora 1.x adaptation by MOFAN.
+ * Based on Esther Inspired, the Typora theme by lisitan:
+ * https://github.com/lisitan/esther-obsidian-typora-themes
+ * Esther Design System by ESTHER不二 (esthersjw), © 2026:
+ * https://github.com/esthersjw/esther-design-system
+ * Changes: Compact headings, print pagination, and standalone CSS.
+ * Warm paper palette.
+ * License: CC BY-NC-SA 4.0 — https://creativecommons.org/licenses/by-nc-sa/4.0/
  */
 
 html {
@@ -908,9 +910,8 @@ select:focus,
 
 @media print {
   html,
-  body,
-  #write {
-    background: #ffffff !important;
+  body {
+    background: #fefcf6 !important;
   }
 
   #write {
@@ -949,7 +950,7 @@ select:focus,
 
 
 :root {
-  --bg-color: #ffffff;
+  --bg-color: #fefcf6;
   --surface: #fffdf8;
   --surface-strong: #ffffff;
   --surface-soft: #faf6eb;
@@ -1002,11 +1003,11 @@ select:focus,
   color-scheme: light;
 }
 
-/* Pure-white document canvas in the editor and exported documents. */
 html,
-body,
-#write {
-  background: #ffffff;
+body {
+  background:
+    radial-gradient(circle at 86% -8%, rgba(244, 215, 88, 0.18), transparent 28rem),
+    var(--bg-color);
 }
 
 /* Compact document headings; body typography and other component styles are unchanged. */

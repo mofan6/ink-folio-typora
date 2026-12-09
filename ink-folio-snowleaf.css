@@ -1,11 +1,13 @@
 /*
- * MOFAN Folio / 墨笺 · Nocturne / 夜墨
- * Typora 1.x theme adaptation by MOFAN.
- * Based on Esther Design System by ESTHER不二 (esthersjw), © 2026.
- * Source: https://github.com/esthersjw/esther-design-system
- * Changes: Typora styling, compact document headings and print pagination.
- * License: CC BY-NC-SA 4.0
- * https://creativecommons.org/licenses/by-nc-sa/4.0/
+ * Ink Folio / 墨笺 · Snowleaf / 雪笺
+ * Typora 1.x adaptation by MOFAN.
+ * Based on Esther Inspired, the Typora theme by lisitan:
+ * https://github.com/lisitan/esther-obsidian-typora-themes
+ * Esther Design System by ESTHER不二 (esthersjw), © 2026:
+ * https://github.com/esthersjw/esther-design-system
+ * Changes: Compact headings, print pagination, and standalone CSS.
+ * Pure-white screen and print backgrounds.
+ * License: CC BY-NC-SA 4.0 — https://creativecommons.org/licenses/by-nc-sa/4.0/
  */
 
 html {
@@ -908,8 +910,9 @@ select:focus,
 
 @media print {
   html,
-  body {
-    background: #fefcf6 !important;
+  body,
+  #write {
+    background: #ffffff !important;
   }
 
   #write {
@@ -948,64 +951,64 @@ select:focus,
 
 
 :root {
-  --bg-color: #151821;
-  --surface: #1b1f29;
-  --surface-strong: #202531;
-  --surface-soft: #11141c;
-  --surface-code: #0d1117;
-  --side-bar-bg-color: #10131a;
-  --text-color: #ddd9cf;
-  --text-muted: #aaa9a8;
-  --text-faint: #777b86;
-  --heading-color: #f1ede3;
-  --primary-color: #68a9ec;
-  --primary-soft: rgba(104, 169, 236, 0.13);
+  --bg-color: #ffffff;
+  --surface: #fffdf8;
+  --surface-strong: #ffffff;
+  --surface-soft: #faf6eb;
+  --surface-code: #f7f8fa;
+  --side-bar-bg-color: #faf6eb;
+  --text-color: #1a1a2e;
+  --text-muted: #555568;
+  --text-faint: #85858f;
+  --heading-color: #17172a;
+  --primary-color: #2b7fd8;
+  --primary-soft: rgba(43, 127, 216, 0.10);
   --accent-color: #f4d758;
-  --accent-soft: rgba(244, 215, 88, 0.18);
-  --danger-color: #ff7082;
-  --danger-soft: rgba(255, 112, 130, 0.12);
-  --border-color: #303645;
-  --border-strong: #454c5c;
-  --shadow-color: rgba(0, 0, 0, 0.28);
-  --code-text: #e7e3d9;
-  --code-muted: #9ca4b4;
-  --code-toolbar: #1b1f29;
-  --code-border: #303645;
-  --code-cursor: #f4d758;
-  --code-active-line: rgba(244, 215, 88, 0.07);
-  --code-comment: #9ca4b4;
-  --code-keyword: #e997d4;
-  --code-operator: #ff8b9a;
-  --code-string: #8ed39f;
-  --code-number: #c3a6ff;
-  --code-variable: #e7e3d9;
-  --code-property: #77d4dd;
-  --code-tag: #ff8b9a;
-  --code-type: #8ed39f;
-  --mermaid-theme: night;
-  --inline-code-bg: #292331;
-  --inline-code-text: #ff8b9a;
+  --accent-soft: rgba(244, 215, 88, 0.28);
+  --danger-color: #e84a5f;
+  --danger-soft: rgba(232, 74, 95, 0.10);
+  --border-color: #e8e0cf;
+  --border-strong: #d8ccb5;
+  --shadow-color: rgba(62, 48, 22, 0.10);
+  --code-toolbar: #eef0f4;
+  --code-border: #d9dde5;
+  --code-text: #252832;
+  --code-muted: #727887;
+  --code-cursor: #156fd1;
+  --code-active-line: rgba(43, 127, 216, 0.08);
+  --code-comment: #5f6675;
+  --code-keyword: #8a2d75;
+  --code-operator: #b4233a;
+  --code-string: #2f6f3e;
+  --code-number: #6346a5;
+  --code-variable: #252832;
+  --code-property: #006d77;
+  --code-tag: #a1283e;
+  --code-type: #2f6f3e;
+  --mermaid-theme: default;
+  --inline-code-bg: #f5efe1;
+  --inline-code-text: #b43c50;
   --select-text-bg-color: #f4d758;
-  --select-text-color: #171922;
-  --control-text-color: #a1a5ad;
-  --control-text-hover-color: #f1ede3;
-  --item-hover-bg-color: rgba(244, 215, 88, 0.10);
-  --item-hover-text-color: #f1ede3;
-  --active-file-bg-color: rgba(104, 169, 236, 0.14);
-  --active-file-text-color: #8bc0f4;
-  --active-file-border-color: #68a9ec;
-  --window-border: 1px solid #303645;
-  --rawblock-edit-panel-bd: #303645;
-  --search-select-bg-color: rgba(244, 215, 88, 0.36);
-  --focus-ring: rgba(104, 169, 236, 0.34);
-  color-scheme: dark;
+  --select-text-color: #1a1a2e;
+  --control-text-color: #626275;
+  --control-text-hover-color: #1a1a2e;
+  --item-hover-bg-color: rgba(244, 215, 88, 0.20);
+  --item-hover-text-color: #1a1a2e;
+  --active-file-bg-color: rgba(43, 127, 216, 0.10);
+  --active-file-text-color: #1f68b4;
+  --active-file-border-color: #2b7fd8;
+  --window-border: 1px solid #e8e0cf;
+  --rawblock-edit-panel-bd: #e0d6c3;
+  --search-select-bg-color: rgba(244, 215, 88, 0.55);
+  --focus-ring: rgba(43, 127, 216, 0.32);
+  color-scheme: light;
 }
 
+/* Pure-white document canvas in the editor and exported documents. */
 html,
-body {
-  background:
-    radial-gradient(circle at 84% -10%, rgba(43, 127, 216, 0.12), transparent 30rem),
-    var(--bg-color);
+body,
+#write {
+  background: #ffffff;
 }
 
 /* Compact document headings; body typography and other component styles are unchanged. */

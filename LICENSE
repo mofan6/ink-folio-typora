@@ -1,17 +1,21 @@
-MOFAN Folio / 墨笺
+Ink Folio / 墨笺
 Typora theme adaptation by MOFAN
 
-Original design: Esther Design System
+Upstream Typora styles: Esther Inspired by lisitan
+https://github.com/lisitan/esther-obsidian-typora-themes
+
+Original design system: Esther Design System by ESTHER不二 (esthersjw)
 Original design copyright: © 2026 ESTHER不二 (esthersjw)
-Source: https://github.com/esthersjw/esther-design-system
-Original license: https://github.com/esthersjw/esther-design-system/blob/main/LICENSE
+https://github.com/esthersjw/esther-design-system
 
-Changes: Typora stylesheet adaptation, Snowleaf / Amberleaf / Nocturne
-color variants, compact heading sizes and spacing, and print pagination.
+Changes: Added Snowleaf, a pure-white edition for editing and print.
+Renamed Paper and Midnight to Amberleaf and Nocturne. Reduced heading
+sizes and spacing, adjusted page breaks for print, and packaged the
+three editions as standalone CSS files.
 
-The theme stylesheets are licensed under the Creative Commons
+The themes are distributed under the Creative Commons
 Attribution-NonCommercial-ShareAlike 4.0 International license
-(SPDX: CC-BY-NC-SA-4.0).
+(SPDX: CC-BY-NC-SA-4.0). They are provided as is, without warranties.
 
 License summary: https://creativecommons.org/licenses/by-nc-sa/4.0/
 Full legal text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
